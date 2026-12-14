@@ -253,3 +253,15 @@ Fast, safe systems programming language.
 <p align="center">
   <sub><i>Built with <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Heart-Eyes.png" width="14" /></picture> &nbsp;·&nbsp; <code>Secure · Innovate · Empower</code> &nbsp;·&nbsp; © Piyush Kumar</i></sub>
 </p>
+
+## About
+
+I am Piyush Kumar, a Cybersecurity Specialist, Systems Builder and Security Researcher, and Founder and Director of RAKSHANEX TECHNOLOGIES.
+I architect secure-by-design systems, build sovereign open-source tooling, and publish research on AI-agent forensics, systems security, and applied cryptography.
+
+- Certifications: PenTest+, SAL1, and 50+ certifications. TryHackMe Global Top 145.
+- Flagship builds: OmniCore OS, AgentTrace, and RUDRA.
+- Author of ZERO ANONYMITY. Official Cyber Volunteer, Govt of India.
+- Portfolio: [piyushsec.vercel.app](https://piyushsec.vercel.app/) | Email: [mr.piyush295@gmail.com](mailto:mr.piyush295@gmail.com) | GitHub: [@rakshanex](https://github.com/rakshanex)
+
+> Secure. Innovate. Empower.
